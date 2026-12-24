@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07132d" />
+    <title>極限煙囪投遞員</title>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="極限煙囪投遞員首頁"><span class="brand-icon">🎄</span><span>雪夜特快 <b>CHIMNEY DASH</b></span></a>
+        <div class="top-note"><span class="live-dot"></span> 北極配送任務進行中</div>
+      </header>
+      <section class="game-card" aria-label="遊戲區">
+        <div class="hud">
+          <div class="hud-block score-block"><span class="hud-label">得分</span><strong id="score">0</strong></div>
+          <div class="hud-block combo-block"><span class="hud-label">連擊</span><strong id="combo">× 0</strong></div>
+          <div class="hud-block wind-block"><span class="wind-icon">〰</span><div><span class="hud-label">高空風勢</span><strong id="wind">順風 · 2 級</strong></div></div>
+          <div class="hud-block spirit-block"><span class="hud-label">聖誕精神</span><div class="hearts" id="hearts">♥ ♥ ♥</div></div>
+        </div>
+        <div id="game-mount" class="game-mount"></div>
+        <div class="charge-meter" id="charge-meter" aria-live="polite">
+          <span>投擲力道</span><div class="charge-track"><i id="charge-fill"></i></div><b id="charge-label">短按 · 近</b>
+        </div>
+        <div class="game-footer"><span><kbd>按住</kbd> 蓄力，<kbd>放開</kbd> 投遞</span><span class="footer-tip">短按投近，長按投遠；對準煙囪中心可獲得完美命中</span><span class="level-chip">配送區 <b id="level">01</b></span></div>
+        <div class="screen-overlay" id="overlay">
+          <div class="overlay-card">
+            <div class="ornament">✦　❄　✦</div>
+            <p class="eyebrow">SANTA'S NIGHT SHIFT</p>
+            <h1 id="overlay-title">極限煙囪<br/><em>投遞員</em></h1>
+            <p class="overlay-copy" id="overlay-copy">乘著雪橇飛越雪夜小鎮，抓準時機，把禮物送進煙囪！</p>
+            <div class="overlay-actions">
+              <button class="play-button" id="play-button">開始配送 <span>→</span></button>
+              <button class="secondary-button hidden" id="secondary-button">重新開始</button>
+            </div>
+            <div class="controls-hint"><span>⌨ 空白鍵</span><i>·</i><span>點擊畫面投擲</span></div>
+          </div>
+        </div>
+      </section>
+      <footer class="page-footer"><span>❄</span> 一趟完美的聖誕配送，從準心開始。 <span>❄</span></footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
